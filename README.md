@@ -20,7 +20,7 @@ build AI models capable of:
 ## Dataset Description
 
 The dataset contains diverse real-world scenarios.
-[Click below to explore dataset](https://www.kaggle.com/competitions/dal-shemagh-detection-challenge/data)
+[Click here to explore dataset](https://www.kaggle.com/competitions/dal-shemagh-detection-challenge/data)
 
 ### Images may include:
 
@@ -30,12 +30,7 @@ The dataset contains diverse real-world scenarios.
 -  A shemagh without a person  
 -  Neither a person nor a shemagh  
 
-
-## Task Type
-- Object Detection  
-- Classification  
-- Localization  
-
+دد
 ---
 
 # Expected Output
