@@ -1,0 +1,7 @@
+names:
+  0: Person
+  1: Shemagh
+path: /content/drive/MyDrive/dal-shemagh-detection-challenge
+test: images/test
+train: images/train
+val: images/val
