@@ -30,7 +30,6 @@ The dataset contains diverse real-world scenarios.
 -  A shemagh without a person  
 -  Neither a person nor a shemagh  
 
-دد
 ---
 
 # Expected Output
